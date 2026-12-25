@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_subtitle">Dein Handy als Kamera in OBS</string>
+    <string name="main_found">OBS IM NETZWERK UND PER USB</string>
+    <string name="main_searching">Suche …</string>
+    <string name="main_none">Noch keine DragonCam-Quelle gefunden. Füge in OBS die Quelle „DragonCam (Handy-Kamera)“ hinzu. Handy und PC müssen im selben WLAN sein, oder das Handy hängt per USB am PC.</string>
+    <string name="main_tap">Quelle antippen zum Verbinden.</string>
+    <string name="main_wifi">WLAN %1$s</string>
+    <string name="main_busy">belegt</string>
+    <string name="main_scan">QR-Code scannen</string>
+    <string name="main_scan_prompt">Scanne den QR-Code der DragonCam-Quelle in OBS</string>
+    <string name="main_bad_qr">Das ist kein DragonCam-QR-Code.</string>
+    <string name="main_manual">Adresse eingeben</string>
+    <string name="main_manual_text">Die Adresse steht in OBS bei der DragonCam-Quelle (zum Beispiel 192.168.1.20:47480).</string>
+    <string name="main_connect">Verbinden</string>
+    <string name="main_auto">Mit der letzten Quelle von selbst verbinden</string>
+    <string name="main_help">USB: In den Entwickleroptionen „USB-Debugging“ einschalten und das Handy an den PC stecken. Den Rest erledigt OBS. WLAN: OBS in der Windows-Firewall für private Netzwerke zulassen.</string>
+    <string name="footer">© 2026 RedDragonNode · DragonCam %1$s · Lizenz: GPL v2 oder neuer · Ohne Gewährleistung · Quellcode auf GitHub</string>
+    <string name="camera_front">Frontkamera</string>
+    <string name="camera_back">Rückkamera</string>
+    <string name="camera_external">Externe Kamera</string>
+    <string name="stream_connecting">Verbinde mit %1$s · %2$s …</string>
+    <string name="stream_connected">Verbunden mit %1$s · %2$s (%3$s)\nWarte auf OBS …</string>
+    <string name="stream_live">Live in %1$s · %2$s (%3$s)</string>
+    <string name="stream_paused">%1$s · %2$s: Pause, solange die Quelle nicht zu sehen ist</string>
+    <string name="stream_dropped">%1$d Bilder verworfen</string>
+    <string name="stream_dim">Bildschirm dunkel</string>
+    <string name="stream_disconnect">Trennen</string>
+    <string name="error_no_camera">Keine Kamera gefunden</string>
+    <string name="error_camera">Kamerafehler %1$d</string>
+    <string name="error_session">Die Kamera unterstützt diese Einstellungen nicht</string>
+    <string name="error_encoder">Der Video-Encoder unterstützt diese Einstellungen nicht</string>
+</resources>
